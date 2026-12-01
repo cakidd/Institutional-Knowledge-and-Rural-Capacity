@@ -60,4 +60,93 @@ The development of technical capacity within southern West Virginia may help cre
 
 ### ALLIS
 
-The development of ALLIS grew from questions about how geographic, social, temporal, and institutional relationships could be represented through mathematics and computational technology. Conventional geographic information systems provide tools for examining spatial relationships, while other computational systems provide tools for organizing and interpreting information. ALLIS explores how these capabilities might function within an integrated intelligence architecture. Its development brings together mathematical representation, geographic information, cognitive architecture, learning, and governed access to knowledge
+The development of ALLIS grew from questions about how geographic, social, temporal, and institutional relationships could be represented through mathematics and computational technology. Conventional geographic information systems provide tools for examining spatial relationships, while other computational systems provide tools for organizing and interpreting information. ALLIS explores how these capabilities might function within an integrated intelligence architecture. Its development brings together mathematical representation, geographic information, cognitive architecture, learning, and governed access to knowledge.
+
+The architecture also draws inspiration from the organization of the human brain. The blood-brain barrier, specialized neurological functions, and the relationships between different forms of cognitive processing influenced the development of its computational structure. These biological relationships provide a starting point for investigating how intelligence might be organized rather than simply increasing its computational capabilities. Biological inspiration does not establish biological equivalence or demonstrate consciousness.
+
+An important principle within ALLIS is the separation of knowledge, intelligence, capability, and authority. Access to information does not automatically provide permission to use or disclose it. The ability to perform an action does not establish authority to carry it out. These distinctions provide a foundation for examining how intelligence might learn and develop while remaining within established operational boundaries.
+
+ALLIS may eventually provide tools for making institutional knowledge more accessible across geographic, social, economic, and organizational environments. Its potential use within Mount Hope provides a practical setting for examining some of these capabilities. However, its broader mathematical and computational research extends beyond rural community development. Existing engineering and formal verification results remain limited to their documented scope, and further independent evaluation is necessary.
+
+[ALLIS Technical Research Portfolio](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System)
+
+## From Community Conversations to Community Capacity
+
+The relationships between these areas of work provide a potential framework for examining community development. Community Conversations introduces the experiences and knowledge of residents into the process. Community Champions may help preserve this knowledge while developing local leadership and stewardship. MountainShares, the Commons, community infrastructure, and computational technology provide additional means of examining how knowledge can contribute to opportunity.
+
+```mermaid
+flowchart TD
+    A[Community Conversations] --> B[Community Knowledge]
+    B --> C[Community Leadership and Stewardship]
+    C --> D[Governed Institutional Knowledge]
+    D --> E[Access to Information and Resources]
+    E --> F[Informed Community Participation]
+    F --> G[Economic and Social Opportunity]
+    G --> H[Community Capacity]
+    H --> A
+```
+
+This framework represents a proposed relationship between community participation, institutional knowledge, and rural development. It does not represent a completed or independently evaluated system. Each component provides a separate opportunity for research, implementation, and evaluation. Together, they may help explain how communities can develop and maintain their own capacity.
+
+## Research Questions
+
+The central research question provides a foundation for several related areas of study. Geography examines the distribution of resources and opportunities, while Leadership Studies examines the development and sustainability of human institutions. Mathematics and computational science provide additional means of representing and evaluating these relationships.
+
+| Area of study | Research question |
+|---|---|
+| Geography | How do relationships between people, places, and resources influence access to opportunity? |
+| Sociology | How does collective knowledge influence the development and behavior of institutions? |
+| Leadership Studies | How can communities develop leadership capacity across generations? |
+| Rural Development | Can access to institutional knowledge reduce barriers to economic participation? |
+| Cultural Heritage | How can communities preserve and share their knowledge while maintaining local stewardship? |
+| Mathematics | How can relationships between people, place, time, and knowledge be represented? |
+| Computational Science | Can integrated intelligence architectures improve the accessibility and usefulness of knowledge? |
+| Information Governance | How can knowledge and intelligence develop without concentrating operational authority? |
+
+These questions provide potential areas for independent research and interdisciplinary collaboration. Their relationships may contribute to a better understanding of how knowledge influences community capacity. Further study is necessary to establish whether the proposed relationships produce measurable outcomes.
+
+## Research Methods and Evaluation
+
+The interdisciplinary nature of this work requires several approaches to research. Geographic analysis, community-based research, interviews, institutional studies, mathematical modeling, formal verification, and computational experiments may each contribute to its development. Methods will be selected according to the research questions being examined. Appropriate academic guidance will be necessary to establish reliable methods of evaluation.
+
+The community research may examine changes in access to information, leadership development, institutional knowledge retention, community participation, and economic opportunity. Computational research may examine accuracy, mathematical representation, information governance, learning, and operational integrity. These areas require different methods of evaluation and should not be treated as interchangeable. Findings must remain within the limits of the available evidence.
+
+## Research Ethics and Institutional Independence
+
+Community knowledge belongs within the context of the people, places, and institutions from which it originates. Research involving individuals and communities must respect privacy, consent, cultural heritage, and local authority. Community engagement must remain distinguishable from formal research involving human participants. Appropriate ethical review and research authorization will be necessary before conducting studies requiring such approval.
+
+This repository is maintained independently of Harmony for Hope, Kidd's Technical Services, and any academic institution. References to their work provide context for the development of the research questions. Each organization retains its own governance, resources, responsibilities, and intellectual property. Participation in this research does not establish institutional affiliation, financial obligations, or permission to access protected information.
+
+## Academic Collaboration
+
+This work provides opportunities for collaboration across several academic disciplines. Geographers, sociologists, leadership researchers, economists, mathematicians, computer scientists, and other researchers may approach the central question from different perspectives. Independent examination may help identify weaknesses, develop stronger research methods, and establish new areas of investigation. The purpose of collaboration is to examine the research rather than seek predetermined conclusions.
+
+The research remains open to universities, faculty, students, laboratories, and independent researchers with related interests. Potential collaboration may include literature review, research design, field studies, mathematical examination, computational evaluation, and scholarly publication. The work may also provide a foundation for future doctoral research. No academic affiliation, institutional endorsement, or formal research partnership is implied.
+
+## About the Researcher
+
+**Carrie Ann Kidd, M.A.**  
+Geographer | Rural Development | Leadership Studies
+
+The researcher's academic background includes a Bachelor of Arts in Geography with a specialization in Cartography and Geographic Information Systems and a Master of Arts in Leadership Studies with a Leadership Specialist emphasis. Professional experience includes geographic information systems, regional planning, community development, nonprofit leadership, and historic preservation. These experiences contributed to the development of the community, institutional, mathematical, and computational questions presented within this repository.
+
+The research originates in southern West Virginia and draws upon years of work within its communities. Its intellectual development reflects an interest in the relationships between geography, sociology, leadership, institutions, and technology. The existing organizational and technical repositories preserve separate portions of this work. This independent portfolio provides a place to examine the relationships connecting them.
+
+## Conclusion
+
+The geography of opportunity, the development of community leadership, and access to institutional knowledge provide the three foundations of this research. Geography helps explain the relationships between people, places, and resources, while leadership helps communities develop the capacity to use those resources. Technology may provide additional means of preserving, connecting, and making knowledge accessible. Together, these areas offer an opportunity to examine how rural communities can participate more fully in their own social and economic development.
+
+Southern West Virginia provides the initial environment for this work, but the questions extend beyond its geographic boundaries. Communities should have opportunities to develop their own knowledge, leadership, institutions, and economic capacity. Further research is necessary to understand how these relationships can be strengthened without concentrating authority or creating dependence upon individual leaders. The purpose is to create opportunities for people and communities which might otherwise lack access to them.
+
+---
+
+**Knowledge is the resource.**  
+**Governance is the foundation.**  
+**Opportunity is the outcome.**  
+**People are the purpose.**
+
+---
+
+*How can knowledge be transformed into opportunity without concentrating the power it creates?*
+
+**Community Conversations opens the door.**
