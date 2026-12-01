@@ -60,11 +60,15 @@ The development of technical capacity within southern West Virginia may help cre
 
 ### ALLIS
 
-The development of ALLIS grew from questions about how geographic, social, temporal, and institutional relationships could be represented through mathematics and computational technology. Conventional geographic information systems provide tools for examining spatial relationships, while other computational systems provide tools for organizing and interpreting information. ALLIS explores how these capabilities might function within an integrated intelligence architecture. Its development brings together mathematical representation, geographic information, cognitive architecture, learning, and governed access to knowledge.
+The development of ALLIS grew from questions about how geographic, social, temporal, and institutional relationships could be represented through mathematics and computational technology. Conventional geographic information systems provide tools for examining spatial relationships, while other computational systems provide tools for organizing and interpreting information. ALLIS explores how these capabilities might function within an integrated computational architecture. Its development brings together mathematical representation, geographic information, cognitive processes, learning, and governed access to knowledge.
 
-The architecture also draws inspiration from the organization of the human brain. The blood-brain barrier, specialized neurological functions, and the relationships between different forms of cognitive processing influenced the development of its computational structure. These biological relationships provide a starting point for investigating how intelligence might be organized rather than simply increasing its computational capabilities. Biological inspiration does not establish biological equivalence or demonstrate consciousness.
+ALLIS uses artificial intelligence as part of its architecture rather than functioning as a single artificial intelligence model. Its development focuses on the relationships and processes through which mathematical representations, artificial intelligence models, memory, and specialized computational components interact. Much like geography examines the relationships between objects within an environment, ALLIS examines the relationships between components within a computational environment. Whether intelligence can develop through these interactions beyond the capabilities of its individual components remains a question for scientific investigation.
+
+The architecture also draws inspiration from the organization of the human brain. The blood-brain barrier, specialized neurological functions, and the relationships between different forms of cognitive processing influenced the development of its computational structure. These biological relationships provide a starting point for investigating the conditions and processes through which intelligence might develop. Biological inspiration does not establish biological equivalence or demonstrate consciousness.
 
 An important principle within ALLIS is the separation of knowledge, intelligence, capability, and authority. Access to information does not automatically provide permission to use or disclose it. The ability to perform an action does not establish authority to carry it out. These distinctions provide a foundation for examining how intelligence might learn and develop while remaining within established operational boundaries.
+
+The development of ALLIS is organized around the establishment of a governed computational foundation, the integration of mathematical knowledge representations, and the development of cognitive processes. Governed architectural evolution represents a subsequent area of research. Each stage requires its own methods of qualification and evaluation. The development of additional intelligence should not automatically expand operational authority.
 
 ALLIS may eventually provide tools for making institutional knowledge more accessible across geographic, social, economic, and organizational environments. Its potential use within Mount Hope provides a practical setting for examining some of these capabilities. However, its broader mathematical and computational research extends beyond rural community development. Existing engineering and formal verification results remain limited to their documented scope, and further independent evaluation is necessary.
 
@@ -100,7 +104,7 @@ The central research question provides a foundation for several related areas of
 | Rural Development | Can access to institutional knowledge reduce barriers to economic participation? |
 | Cultural Heritage | How can communities preserve and share their knowledge while maintaining local stewardship? |
 | Mathematics | How can relationships between people, place, time, and knowledge be represented? |
-| Computational Science | Can integrated intelligence architectures improve the accessibility and usefulness of knowledge? |
+| Computational Science | Can intelligence develop through the relationships and processes within an integrated computational architecture? |
 | Information Governance | How can knowledge and intelligence develop without concentrating operational authority? |
 
 These questions provide potential areas for independent research and interdisciplinary collaboration. Their relationships may contribute to a better understanding of how knowledge influences community capacity. Further study is necessary to establish whether the proposed relationships produce measurable outcomes.
@@ -111,11 +115,15 @@ The interdisciplinary nature of this work requires several approaches to researc
 
 The community research may examine changes in access to information, leadership development, institutional knowledge retention, community participation, and economic opportunity. Computational research may examine accuracy, mathematical representation, information governance, learning, and operational integrity. These areas require different methods of evaluation and should not be treated as interchangeable. Findings must remain within the limits of the available evidence.
 
+Understanding the distribution of opportunity also requires an examination of existing conditions before introducing new programs or technologies. Establishing these conditions may help researchers identify changes in accessibility, participation, leadership, and institutional capacity over time. Comparisons with other communities and existing approaches may provide additional insight into the effectiveness of the proposed methods. Both positive and negative findings should contribute to the continued development of the research.
+
 ## Research Ethics and Institutional Independence
 
-Community knowledge belongs within the context of the people, places, and institutions from which it originates. Research involving individuals and communities must respect privacy, consent, cultural heritage, and local authority. Community engagement must remain distinguishable from formal research involving human participants. Appropriate ethical review and research authorization will be necessary before conducting studies requiring such approval.
+Community knowledge exists within the context of the people, places, and institutions from which it originates. Research involving individuals and communities must respect privacy, consent, cultural heritage, and local authority. Community engagement must remain distinguishable from formal research involving human participants. Appropriate ethical review and research authorization will be necessary before conducting studies requiring such approval.
 
 This repository is maintained independently of Harmony for Hope, Kidd's Technical Services, and any academic institution. References to their work provide context for the development of the research questions. Each organization retains its own governance, resources, responsibilities, and intellectual property. Participation in this research does not establish institutional affiliation, financial obligations, or permission to access protected information.
+
+The development of knowledge should not require communities to surrender control over their information or institutions. Computational technology should provide additional opportunities for people to understand and participate in their communities rather than replace their judgment. The research must also recognize the potential conflicts between community development, commercial activity, and independent scholarship. These relationships require appropriate boundaries, transparency, and accountability.
 
 ## Academic Collaboration
 
