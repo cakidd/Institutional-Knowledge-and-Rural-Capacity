@@ -10,9 +10,9 @@
 
 > **How can a university and a rural community work together to transform knowledge into locally sustained economic opportunity?**
 
-Rural communities possess generations of knowledge concerning their land, natural resources, cultural heritage, industries, and institutions. Universities possess complementary resources through education, research, professional expertise, and the development of new knowledge. Although both contribute to regional development, geographic distance and economic conditions may limit opportunities for continued interaction. Developing stronger relationships between these environments could provide additional opportunities for learning, professional development, and local economic growth.
+Rural communities possess generations of knowledge concerning their land, natural resources, cultural heritage, industries, and institutions. Universities possess complementary resources through education, research, professional expertise, and the development of new knowledge. Although both contribute to regional development, geographic distance and economic conditions may limit opportunities for continued interaction. Developing stronger relationships between these environments could provide additional opportunities for education, entrepreneurship, professional development, and local economic growth.
 
-Mount Hope, West Virginia, provides an initial geographic setting for examining these relationships through three connected areas of study: economic geography, community leadership, and community-based education. The Fayette County Community Arts Center provides a potential home for bringing residents, educators, researchers, students, and local professionals together. Rather than beginning with the construction of a new institution, the proposed initiative builds upon existing community resources and relationships. Its development begins with understanding the people and the place.
+Mount Hope, West Virginia, provides an initial geographic setting for examining these relationships through three connected areas of study: economic geography, community leadership, and community-based education. The Fayette County Community Arts Center provides a potential home for bringing residents, educators, researchers, students, entrepreneurs, and local professionals together. The proposed expansion of its cultural, educational, and entrepreneurial spaces could provide opportunities for people to acquire knowledge and apply it within their own community. Its development begins with understanding the people, the place, and the resources already present.
 
 **Community Conversations opens the door.**
 
@@ -24,11 +24,13 @@ Mount Hope, West Virginia, provides an initial geographic setting for examining 
 
 Economic development begins with an understanding of the relationships between people, places, and resources. The presence of natural resources, historic properties, cultural institutions, and regional industries does not necessarily provide residents with opportunities to participate in their development. Access to capital, education, infrastructure, professional expertise, and institutional knowledge influences the distribution of economic opportunity. Geography provides a means of examining these relationships and understanding their consequences for rural communities.
 
-Mount Hope occupies an interesting position within southern West Virginia. Its coalfields history, historic architecture, cultural resources, and proximity to New River Gorge National Park and Preserve and the Summit Bechtel Reserve provide opportunities for several forms of economic development. Heritage tourism, outdoor recreation, creative enterprise, historic preservation, and local businesses could contribute to a more diverse downtown economy. Developing these opportunities requires an understanding of regional economic activity and the capacity of local institutions to participate in it.
+Mount Hope occupies an interesting position within southern West Virginia. Its coalfields history, historic architecture, cultural resources, and proximity to New River Gorge National Park and Preserve and the Summit Bechtel Reserve provide opportunities for several forms of economic development. Heritage tourism, outdoor recreation, creative enterprise, culinary entrepreneurship, historic preservation, and local businesses could contribute to a more diverse downtown economy. Developing these opportunities requires an understanding of regional economic activity and the capacity of local institutions to participate in it.
 
 ### Connecting Knowledge with Development
 
-Consider the development of a vacant historic commercial property. Information concerning ownership, structural conditions, preservation requirements, market demand, available financing, and potential uses may exist across numerous institutions. Bringing this information together requires knowledge extending beyond any single academic discipline or professional occupation. Without access to the appropriate expertise, a community may struggle to develop resources already present within its geographic boundaries.
+Consider the development of a vacant historic commercial property. Information concerning ownership, structural conditions, preservation requirements, market demand, available financing, and potential uses may exist across numerous institutions. Bringing this information together requires knowledge extending beyond any single academic discipline or professional occupation. Without access to appropriate expertise, a community may struggle to develop resources already present within its geographic boundaries.
+
+The same conditions influence the ability of individuals to establish businesses. Someone with considerable culinary experience may lack access to a suitable commercial kitchen, business education, financing, or professional guidance. An artist may possess the skills necessary to produce marketable work without having access to retail space or opportunities to teach. Connecting educational resources with appropriate physical infrastructure could help reduce some of these barriers to economic participation.
 
 University students and faculty could contribute to investigations involving land ownership, economic activity, infrastructure, historic preservation, business development, and resource accessibility. Residents and local professionals could contribute historical knowledge, practical experience, and an understanding of community conditions. Working together would provide opportunities to examine development questions within an actual geographic environment. The resulting knowledge could support local decision-making while providing meaningful academic experiences.
 
@@ -40,7 +42,7 @@ Several areas of independent research provide a foundation for continued investi
 |---|---|
 | Fayette County absentee ownership | Concentration of land ownership and economic power |
 | Thurmond historic district | Preservation investment and regional economic opportunity |
-| Mount Hope Main Street | Adaptive reuse, cultural resources, and community development |
+| Mount Hope Main Street | Adaptive reuse, cultural resources, entrepreneurship, and community development |
 | New River Gorge region | Connectivity, heritage interpretation, and local knowledge |
 
 These investigations provide opportunities for collaboration without requiring every research question to be addressed simultaneously. Individual studies could develop according to the interests of participating researchers, students, and community institutions. Their findings may contribute to a broader understanding of the relationships influencing rural economic development.
@@ -53,7 +55,7 @@ These investigations provide opportunities for collaboration without requiring e
 
 Every community possesses knowledge extending beyond its written records, maps, and institutional documents. Residents understand their surroundings through experience, relationships, family histories, occupations, and participation in community life. Community Conversations provides an opportunity to bring these experiences into discussions concerning education, economic development, and the future of the community. Understanding local interests and aspirations should precede decisions concerning new programs or infrastructure.
 
-Community Conversations on Main is proposed as a gathering place for residents, educators, students, businesses, artists, and community organizations. Discussions could range from local history and cultural preservation to entrepreneurship, technology, education, and economic development. Participants would have opportunities to share knowledge, identify common interests, and explore questions requiring further investigation. Over time, these conversations could help establish relationships supporting more structured educational and research activities.
+Community Conversations on Main is proposed as a gathering place for residents, educators, students, businesses, artists, entrepreneurs, and community organizations. Discussions could range from local history and cultural preservation to culinary arts, entrepreneurship, technology, education, and economic development. Participants would have opportunities to share knowledge, identify common interests, and explore questions requiring further investigation. Over time, these conversations could help establish relationships supporting more structured educational and research activities.
 
 The purpose is not to arrive with predetermined solutions to community challenges. Academic expertise and local experience offer different perspectives, and both are necessary for understanding the conditions within which development occurs. Bringing these perspectives together may reveal opportunities overlooked when institutions operate independently. Meaningful collaboration begins with listening.
 
@@ -79,15 +81,39 @@ The proposed New River Gorge Safety & Heritage Mesh Pilot explores how connectiv
 
 ### Fayette County Community Arts Center
 
-The Fayette County Community Arts Center was developed around the belief in music, art, and Appalachian heritage as resources for bringing people together. Its location within downtown Mount Hope provides opportunities to extend these activities into community education and applied research. Collaboration with academic institutions could introduce additional educational resources while preserving the center's existing cultural and charitable purposes. The proposed development of a community learning center represents a natural extension of this work.
+The Fayette County Community Arts Center was developed around the belief in music, art, and Appalachian heritage as resources for bringing people together. Its location within downtown Mount Hope provides opportunities to extend these activities into community education, entrepreneurship, and applied research. Collaboration with academic institutions could introduce additional educational resources while preserving the center's existing cultural and charitable purposes. The proposed development of a community learning center represents a natural extension of this work.
 
 A community learning center could provide opportunities for residents to explore subjects relevant to their interests, occupations, and aspirations. Students could participate in community-based projects, faculty could pursue applied research, and local professionals could contribute practical experience. Educational activities might include workshops, public lectures, supervised fieldwork, professional development, and collaborative projects. The nature and frequency of these activities would develop according to community interests and the resources of participating institutions.
+
+The proposed redevelopment of 704 and 708 Main Street provides an opportunity to connect education with practical economic participation. Gallery space, a makerspace, meeting facilities, and a restaurant incubator could provide complementary environments for developing and applying knowledge. Each would serve a different educational and economic purpose while contributing to the continued development of the arts center. Their establishment would depend upon property arrangements, engineering, financing, operating feasibility, and appropriate approvals.
+
+### Creative Enterprise and the Makerspace
+
+Artists and craftspeople possess knowledge acquired through years of practice, experimentation, and participation within cultural traditions. The Fayette County Community Arts Center provides an existing environment for sharing this knowledge through creative activity. Expanded gallery and makerspace facilities could introduce additional opportunities for instruction, production, exhibitions, and retail participation. Local makers could develop their businesses while contributing to the education of others.
+
+Collaboration with academic institutions could introduce opportunities to examine product development, design, marketing, business management, cultural preservation, and the creative economy. Students could learn alongside practicing artists while contributing knowledge relevant to their own academic disciplines. Residents could participate in workshops and develop skills according to their personal or professional interests. The relationship between creative education and entrepreneurship provides a practical subject for continued economic-geographical research.
+
+### Restaurant Incubator and Culinary Entrepreneurship
+
+Food provides an important connection between geography, culture, agriculture, family traditions, and economic activity. Southern West Virginia possesses culinary knowledge reflecting generations of Appalachian experience alongside the cultural traditions of people arriving through the region's industrial history. Preserving and developing this knowledge provides opportunities for cultural education as well as entrepreneurship. The development of a restaurant incubator at 708 Main Street could provide a practical environment for exploring these relationships.
+
+Establishing a restaurant requires considerably more than culinary ability. Entrepreneurs must understand food safety, licensing, inventory, purchasing, financial management, marketing, customer service, and the costs associated with maintaining a commercial facility. A restaurant incubator could provide an environment for developing these competencies while reducing some of the barriers associated with establishing an independent business. Its eventual operating structure would depend upon feasibility studies, appropriate facilities, regulatory requirements, and available resources.
+
+University collaboration could support education involving business management, hospitality, nutrition, food systems, marketing, and economic geography. Students and faculty could participate in studies concerning local food supply chains, consumer demand, operating costs, and relationships between regional tourism and downtown businesses. Local cooks, producers, and entrepreneurs could contribute practical knowledge while developing additional professional skills. These activities could connect academic learning with the establishment and growth of locally owned enterprises.
+
+The restaurant incubator could also complement existing arts, music, and heritage activities within downtown Mount Hope. Cultural events, walking tours, exhibitions, and educational programs may provide opportunities for introducing visitors to local food traditions and businesses. Relationships with regional agricultural producers could provide additional subjects for research concerning the circulation of economic value. The economic viability of these relationships would require investigation rather than assumptions about visitor demand or future revenue.
+
+The long-term objective is to provide aspiring food entrepreneurs with opportunities to develop their businesses before assuming the full responsibilities associated with independent restaurant ownership. Successful participation might eventually lead to new businesses occupying other commercial spaces within the community. The incubator could subsequently provide opportunities for additional entrepreneurs to develop their knowledge and experience. This recurring relationship between education, enterprise, and community stewardship provides a concrete opportunity to investigate locally sustained economic development.
+
+### Educational Opportunities
 
 | Area of learning | Potential community application |
 |---|---|
 | Geography and GIS | Mapping, community planning, and economic development |
 | Leadership Studies | Leadership development, governance, and community stewardship |
-| Business and Economics | Entrepreneurship, financial literacy, and local enterprise |
+| Business and Economics | Entrepreneurship, financial literacy, and enterprise development |
+| Culinary Arts and Hospitality | Restaurant incubation, food entrepreneurship, and visitor experiences |
+| Agriculture and Food Systems | Regional producers, supply chains, and local economic circulation |
 | History and Humanities | Appalachian heritage, archival research, and preservation |
 | Music and Visual Arts | Creative education, cultural expression, and creative enterprise |
 | Mathematics and Science | Scientific literacy, environmental studies, and applied research |
@@ -117,15 +143,16 @@ The development of the learning center does not depend upon completion of ALLIS.
 
 ## From Knowledge to Opportunity
 
-Community-based education establishes a relationship between academic knowledge and the experience of people living within a geographic environment. Community Conversations provides opportunities to identify shared interests, while education and applied research contribute to the development of practical skills and institutional knowledge. The application of these resources within existing communities may contribute to economic participation and local leadership. Continued stewardship and reinvestment help sustain the process over time.
+Community-based education establishes a relationship between academic knowledge and the experience of people living within a geographic environment. Community Conversations provides opportunities to identify shared interests, while education and applied research contribute to the development of practical skills and institutional knowledge. The application of these resources through cultural activities, entrepreneurship, community stewardship, and professional development may contribute to economic participation. Continued learning and local reinvestment help sustain the process over time.
 
 ```mermaid
 flowchart TD
     A[Community Conversations]
     B[Shared Learning and Research]
-    C[Local Skills and Leadership]
-    D[Economic Opportunity]
+    C[Practical Skills and Leadership]
+    D[Enterprise and Economic Opportunity]
     E[Community Stewardship and Reinvestment]
+
     A --> B
     B --> C
     C --> D
@@ -133,17 +160,17 @@ flowchart TD
     E --> A
 ```
 
-The university and the community participate throughout this process, each contributing knowledge and experience. The Fayette County Community Arts Center provides a potential physical environment for maintaining these relationships. Economic opportunity provides an outcome to investigate, while continued learning allows the community and its academic collaborators to evaluate their progress. The process is intended to develop capacity rather than dependence.
+The university and the community participate throughout this process, each contributing knowledge and experience. The Fayette County Community Arts Center provides a potential physical environment for maintaining these relationships, while its proposed entrepreneurial facilities provide opportunities for putting knowledge into practice. Economic opportunity provides an outcome to investigate, while continued learning allows the community and its academic collaborators to evaluate their progress. The process is intended to develop capacity rather than dependence.
 
 ## Beginning the Collaboration
 
-The initial opportunity for collaboration lies within the existing community rather than a future building or technological system. Community Conversations could provide a starting point for bringing residents and academic participants together to identify subjects of mutual interest. An initial workshop, geographic investigation, heritage project, or leadership activity could develop from these discussions. The selection of activities would reflect community needs, academic interests, and available resources.
+The initial opportunity for collaboration lies within the existing community rather than a future building or technological system. Community Conversations could provide a starting point for bringing residents and academic participants together to identify subjects of mutual interest. An initial workshop, geographic investigation, heritage project, culinary education program, or leadership activity could develop from these discussions. The selection of activities would reflect community needs, academic interests, and available resources.
 
 Early collaboration could help establish a foundation for three longer-term objectives.
 
 1. **Community education:** Develop accessible opportunities for lifelong learning, practical education, and professional development.
 2. **Applied research:** Establish collaborative investigations addressing geographic, economic, cultural, institutional, and technological questions.
-3. **Local capacity:** Develop the skills, leadership, institutional relationships, and economic opportunities necessary for continued community development.
+3. **Local economic capacity:** Develop the skills, leadership, entrepreneurial resources, and institutional relationships necessary for continued community development.
 
 The development of a permanent learning environment would follow the establishment of meaningful educational relationships. Continued participation and evaluation could help determine the types of facilities, educational resources, staffing, and financial support necessary to sustain the initiative. Each participating institution would contribute according to its interests, responsibilities, and available capacity. The resulting relationship should benefit academic learning as well as the community.
 
@@ -157,7 +184,7 @@ The broader research program examines the following question:
 
 > **How can knowledge be transformed into opportunity without concentrating the power it creates?**
 
-University–community collaboration provides a concrete environment for investigating selected aspects of this question. Educational accessibility, leadership development, institutional knowledge retention, and economic participation provide potential areas of empirical study. Mathematics and computational science introduce further opportunities for examining the representation and organization of relationships. Each investigation would require appropriate methodologies and independent academic examination.
+University–community collaboration provides a concrete environment for investigating selected aspects of this question. Educational accessibility, leadership development, institutional knowledge retention, entrepreneurship, and economic participation provide potential areas of empirical study. Mathematics and computational science introduce further opportunities for examining the representation and organization of relationships. Each investigation would require appropriate methodologies and independent academic examination.
 
 [Research Statement — Intellectual Development and Research Agenda](Research%20Statement/Research%20Statement.md)
 
@@ -173,7 +200,8 @@ Geographic analysis provides opportunities to examine the existing distribution 
 | Knowledge development | Demonstrated learning and practical competencies |
 | Community leadership | Participation, mentorship, and continued stewardship |
 | Institutional capacity | Knowledge retention, collaborative projects, and organizational continuity |
-| Economic opportunity | Employment, enterprise development, and access to resources |
+| Entrepreneurship | Business formation, participant progress, and enterprise sustainability |
+| Local economic activity | Employment, local purchasing, business occupancy, and circulation of economic value |
 | Long-term sustainability | Continued participation, operating resources, and local reinvestment |
 
 Evaluation must distinguish educational participation from demonstrated economic outcomes. Establishing initial conditions would provide a foundation for examining changes over time. Academic collaborators could help develop appropriate comparative methods, identify limitations, and determine whether observed changes are attributable to the activities under investigation. Both positive and negative findings should inform continued development.
@@ -184,13 +212,13 @@ Academic institutions, community organizations, businesses, and individual resea
 
 Community participation does not automatically constitute consent to research or permission to collect and publish personal information. Research involving human participants would proceed through appropriate ethical review and authorization. Local knowledge, cultural heritage, and institutional records must be handled with respect for their origins and applicable permissions. Commercial relationships and potential conflicts of interest would remain transparent and subject to appropriate review.
 
-The proposed community learning center does not represent an established academic affiliation, university campus, funded partnership, or approved construction project. Its development remains open to academic institutions and community partners interested in exploring university–community collaboration. Initial discussions would establish areas of shared interest before any institutional commitments are made.
+The proposed community learning center does not represent an established academic affiliation, university campus, funded partnership, or approved construction project. The restaurant incubator and expanded creative enterprise facilities remain proposed developments requiring appropriate technical, financial, operational, and regulatory review. Their development remains open to academic institutions and community partners interested in exploring university–community collaboration. Initial discussions would establish areas of shared interest before any institutional commitments are made.
 
 ---
 
 ## Academic Collaboration
 
-Opportunities for academic collaboration extend across economic geography, leadership, education, sociology, economics, mathematics, physics, computer science, and the humanities. Faculty and students may contribute through individual research projects, community-based learning, professional education, and interdisciplinary investigations. Academic mentorship and access to research resources could also contribute to the continued development of the independent scholarship supporting this initiative. Collaboration would provide opportunities to examine existing research, develop stronger methodologies, and pursue additional questions.
+Opportunities for academic collaboration extend across economic geography, leadership, education, sociology, economics, mathematics, physics, computer science, culinary arts, hospitality, business, and the humanities. Faculty and students may contribute through individual research projects, community-based learning, professional education, and interdisciplinary investigations. Academic mentorship and access to research resources could also contribute to the continued development of the independent scholarship supporting this initiative. Collaboration would provide opportunities to examine existing research, develop stronger methodologies, and pursue additional questions.
 
 The broader research program may provide a foundation for future doctoral study, while the community learning initiative provides opportunities for practical collaboration. These endeavors complement one another without requiring their administration through a single academic program. Individual investigations could develop within the disciplines and institutions best suited to their examination. The purpose of academic collaboration is to develop knowledge rather than seek confirmation of predetermined conclusions.
 
@@ -212,7 +240,7 @@ Economic geography provides a means of understanding the distribution of resourc
 
 Leadership provides a means of developing the human capacity necessary to sustain community institutions. Community Conversations introduces opportunities for shared understanding, while Community Champions provides a proposed pathway toward practical education, leadership development, and continued stewardship. Universities and community organizations could contribute to the development of people capable of applying knowledge within their own geographic environments. The value of these relationships extends beyond the completion of any individual project.
 
-The Fayette County Community Arts Center provides a potential home for an enduring relationship between academic learning and community life. Its development as a community learning center would bring education, research, cultural heritage, and practical economic development into a shared environment. The initiative begins with people learning from one another and develops through their ability to put knowledge into practice. Its ultimate purpose is to create opportunities for people to learn, work, contribute, and build meaningful lives within the communities they call home.
+The Fayette County Community Arts Center provides a potential home for an enduring relationship between academic learning and community life. Its proposed learning center, makerspace, gallery, and restaurant incubator could bring education, cultural heritage, research, and entrepreneurship into a shared environment. Developing these resources alongside opportunities for technical education and professional experience may help connect academic knowledge with locally sustained economic development. The ultimate purpose is to create opportunities for people to learn, work, contribute, and build meaningful lives within the communities they call home.
 
 ---
 
